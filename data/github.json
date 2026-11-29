@@ -7,40 +7,8 @@
     "totalCommitContributions": 134,
     "totalPullRequestContributions": 8,
     "contributionCalendar": {
-      "totalContributions": 1467,
+      "totalContributions": 1488,
       "weeks": [
-        {
-          "contributionDays": [
-            {
-              "date": "2025-11-23",
-              "contributionCount": 0
-            },
-            {
-              "date": "2025-11-24",
-              "contributionCount": 0
-            },
-            {
-              "date": "2025-11-25",
-              "contributionCount": 0
-            },
-            {
-              "date": "2025-11-26",
-              "contributionCount": 0
-            },
-            {
-              "date": "2025-11-27",
-              "contributionCount": 0
-            },
-            {
-              "date": "2025-11-28",
-              "contributionCount": 0
-            },
-            {
-              "date": "2025-11-29",
-              "contributionCount": 0
-            }
-          ]
-        },
         {
           "contributionDays": [
             {
@@ -1701,7 +1669,15 @@
             },
             {
               "date": "2026-11-28",
-              "contributionCount": 0
+              "contributionCount": 16
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-11-29",
+              "contributionCount": 5
             }
           ]
         }
